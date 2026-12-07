@@ -8,21 +8,19 @@ Build a cinematic maritime portfolio for Abdirahman Ahmed, a B.S. Computer Scien
 
 ## 2. Reference analysis
 
-Images are numbered in the order supplied. They establish the art direction. Production assets and usage rights are pending.
+Images are numbered in the order supplied. They establish the art direction. The static foundation uses original scenic assets inspired by these references.
 
 | Reference | Composition and lighting | Design implication |
 | --- | --- | --- |
 | 1 · Foggy open sea | A soft horizon sits near the upper third. Distant ripples dissolve into blue-gray haze, while darker foreground waves add texture and depth. No object dominates the frame. | Set the hero horizon around 35–40% of its height. Use subdued foreground water to meet the page background and reserve a calm, dark area for type. |
-| 2 · Ice mass in darkness | A jagged central-right form rises out of near-black. Cold side light catches thin ridges, with large areas of shadow and negative space. | Use an isolated edge-lit planetary form for Atlas, with darkness around it and fine texture confined to the subject. |
+| 2 · Ice mass in darkness | A jagged central-right form rises out of near-black. Cold side light catches thin ridges, with large areas of shadow and negative space. | Use the supplied photograph as the sole About background, with the cold ridge light to the right and open black space for text. |
 | 3 · Lighthouse | A centered tower rises from a dark silhouette. Its bright lantern sends broad diagonal shafts through fog, contrasting hard tower edges and soft illumination. | Give the hero one clear visual focal point. Shift the tower to the right third on desktop and preserve a stable left text zone. Later motion should pivot at the lantern and keep bright light away from the name. |
-| 4 · Iceberg and reflection | A compact block of ice sits just right of center. A pale top, shadowed face and broken reflection convey volume and scale against midtone fog. | Carry that quiet framing into Atlas. Give figures room around their subject. Keep the real project chart crisp and use a faint horizontal rule beneath technical media. |
-| 5 · Shipwreck | A grounded sailboat and cliff hold the right side. A curve of wet shoreline leads from the lower left to the hull. A faint lighthouse and tiny birds add depth and scale. | Use the wreck as the About photograph. Preserve the mast, hull and leading shoreline in the mobile crop. Use the right-heavy image beside left-aligned prose on desktop. |
+| 4 · Iceberg and reflection | A compact block of ice sits just right of center. A pale top, shadowed face and broken reflection convey volume and scale against midtone fog. | Use the isolated iceberg and reflection as the sole Projects scenery. Keep application figures crisp and readable. |
+| 5 · Shipwreck | A grounded sailboat and cliff hold the right side. A curve of wet shoreline leads from the lower left to the hull. A faint lighthouse and tiny birds add depth and scale. | An earlier reference for maritime depth and framing. |
 
 ## 3. Creative direction
 
-Use one original lighthouse-and-ocean scene as the full-bleed hero. The camera sits near water level, the horizon feels distant, and diffused light picks out a single lantern. The shipwreck marks a quieter editorial section. SkyOps uses the fog references for an overcast runway or airport approach. Atlas uses the two ice references for isolated planetary imagery and directional light. Actual application screenshots retain their own colors. The same type, spacing, and rules connect all three routes.
-
-Build the page around full-width imagery, clear negative space, square media edges, and a small number of horizontal rules. Place a localized scrim where type needs protection. Keep static fine grain on scenic imagery, clear of controls and screenshots. Give the site its identity through the framing and light of each scene.
+Give each primary route one full-bleed scene: lighthouse and ocean for Home, an illuminated ice formation in near-black for About, iceberg and fog for Projects. Use natural light, atmospheric depth, negative space and shared maritime typography. Set type directly over the landscape. Use limited localized contrast only where required.
 
 ## 4. Color palette
 
@@ -76,56 +74,29 @@ Use Georgia and system sans as fallbacks. Cap long prose at roughly 62 character
 | Fast / reveal / route timing | 160 / 320 / 240 ms |
 | Exit and enter easing | cubic-bezier(0.45, 0, 0.55, 1) and cubic-bezier(0.22, 1, 0.36, 1) |
 
-Keep shared values as CSS custom properties mapped to Tailwind where useful. Use a compact AA home link and inline About and Projects links across sizes. Style hover and current location with thin underlines. Use recognizable GitHub and LinkedIn marks and an envelope icon at 18–20 px inside generous hit areas. Provide accessible names and visible focus. Use descriptive labels for project links. A solid light fill marks a primary action where needed, and an outline or underline marks a secondary action. Define color changes for hover and pressed states and a separate visible focus ring.
+Keep shared values as CSS custom properties mapped to Tailwind where useful. Use a transparent header with inline Home, About and Projects links across sizes. Style hover and current location with thin underlines. Use recognizable GitHub and LinkedIn marks and an envelope icon at 18–20 px inside generous hit areas. Provide accessible names and visible focus. Use descriptive labels for project links. A solid light fill marks a primary action where needed, and an outline or underline marks a secondary action. Define color changes for hover and pressed states and a separate visible focus ring.
 
 ## 7. Sitemap
 
-| Destination | Content and onward navigation |
+| Destination | Content |
 | --- | --- |
-| / | Hero, About, project previews, compact contact footer |
-| /#about | Bio and university affiliation |
-| /#projects | SkyOps and Atlas previews |
-| /projects/skyops | SkyOps case study, verified external links, back to Projects, link to Atlas |
-| /projects/atlas | Atlas case study, verified external links, back to Projects, link to SkyOps |
+| / | Full-viewport lighthouse opening, short introduction, and links to About and Projects |
+| /about | Cold-lit ice formation, biography, UMN education, experience, interests and aspirations |
+| /projects | One iceberg-and-ocean environment for SkyOps and Atlas, with room for actual screenshots and verified links |
 
-Hero social icons go directly to confirmed GitHub, LinkedIn and email destinations. Project route navigation links back to the homepage anchors.
+Use the same integrated Home, About and Projects navigation on all three routes with an accessible current-page state. The retired case-study URLs redirect to the Projects index.
 
-## 8. Homepage layouts
+## 8. Primary page layouts
 
-**Hero.** On desktop, give the scene roughly 85–95% of stable viewport height. Place the tower around 70–75% of frame width. Set the name in the lower-middle left, with the subtitle “Applied AI, full-stack software, and data engineering” and the three icon links directly below it. On tablet, keep the split where both zones fit. Use a dedicated portrait crop on mobile, with the lantern above and slightly right of center and the heading on dark water below it. Allow the hero to grow in short landscape viewports and at text zoom. The static poster and heading appear from the first render.
+**Home.** Fill the first viewport with the lighthouse landscape, including the transparent navigation, name, subtitle, social links and a quiet scroll cue. Place text in the darker water to the left on wide screens and below the lantern on phones. Below the fold, share one short personal introduction and links to About and Projects. Keep the same lighthouse image visible as the reader scrolls, using a stationary layer and limited shading where text needs it.
 
-**About.** Put the text in five columns and the shipwreck in six on desktop, with a gap between them. At medium widths, use two equal panes if copy and photo remain legible. On mobile, stack the bio and university row above the image. Crop near 4:3 while retaining the mast and shoreline. Use a small approved University of Minnesota Block M or sticker beside the university name and degree.
+**About.** Use the supplied cold-lit ice formation as the only scenic image. Preserve its native aspect ratio and natural blacks, shadows and blue ridge light. Anchor it to the right on wider screens and place it above the opening copy on narrow screens. Extend the near-black field to fill the viewport around the image, with no gradient overlay. Keep the image stationary during scrolling. Set the biography, UMN mark and degree, professional experience, interests and aspirations in off-white editorial type directly over the scene. Use verified public-facing role details.
 
-Proposed bio: “I’m a computer science student at the University of Minnesota – Twin Cities. I’m interested in how messy real-world data becomes software people can use, and I want to build intelligent systems that make that information easier to work with.”
+**Projects.** Use a single dark iceberg-and-ocean scene for the entire index. Show SkyOps first, then Atlas in a readable editorial column. Each entry includes its description and technologies, with space for verified screenshots and GitHub/live destinations. Omit unavailable media and destinations from the public page. Real application screenshots are functional content and keep their original colors. The shared sea remains visible around the work, with no decorative project-specific artwork on this page.
 
-**Projects.** Show SkyOps first, then Atlas. Give each preview one semantic link containing a title, summary, artwork and visible “View project” action. Use a seven-column image and five-column description on desktop. Stack artwork above copy on phones and use side-by-side composition on tablets only when the title and summary fit. A small arrow shift and subtle media zoom can respond to hover and focus. Touch opens the link in one tap.
+## 9. Project presentation
 
-| Preview | Summary | Artwork |
-| --- | --- | --- |
-| SkyOps | Full-stack aviation operations platform focused on flight disruptions, aviation weather and operational intelligence. | Original overcast runway or airport approach at dusk. Use a UI inset only when an actual capture is available and legible. |
-| Atlas | Screens and ranks exoplanet candidates using NASA data and physical and environmental characteristics. | Edge-lit planet in a near-black field. Reserve the actual radius-versus-insolation figure for the case study. |
-
-## 9. Dedicated project pages
-
-Both pages use the same reading order. Start with a back link to Projects, H1, short summary, and verified GitHub and live app links. Follow with a hero still or confirmed application screenshot, Motivation, Problem, Features, Architecture, Technologies, Screenshots and demo, and a link to the other case study. Desktop uses a reading column and a side area for stack and links, with wider space for detailed figures. On mobile, put actions below the intro and stack everything else in reading order. Use vertical diagrams when needed. Provide a normal link to a larger screenshot where text is too small.
-
-### SkyOps — Aviation Operations Platform
-
-- Route is `/projects/skyops`.
-- Motivation and problem: Bring flight disruption and aviation weather context into an operational view. [Confirm personal motivation and primary user workflow.]
-- Features: [Verify shipped disruption views, weather views and workflows against the current build.]
-- Architecture: Next.js/React interface, FastAPI/Python service, Supabase/PostgreSQL. [Verify deployed request paths, upstream data sources and persistence boundaries before drawing arrows.]
-- Stack: Python, FastAPI, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Supabase.
-- Proof and links: [Overview screenshot], [verified workflow screenshot], [short walkthrough], [GitHub URL], [live application URL].
-
-### Atlas — Exoplanet Habitability Analysis
-
-- Route is `/projects/atlas`.
-- Motivation and problem: Explore how far public observations can take an Earth-like planet search. Explain radius and insolation as screening inputs and the ranking as a heuristic with limited evidence for habitability.
-- Features: Data cleanup, screening by radius and insolation, ranking, scatterplot and candidate table. [Confirm published controls, thresholds and score formula.]
-- Architecture: NASA Exoplanet Archive CSV → Python/Pandas cleanup → NumPy-supported filtering and ranking → Matplotlib charts and Streamlit UI. [Verify each library’s role in the deployed version.]
-- Stack: Python, Pandas, NumPy, Matplotlib, Streamlit.
-- Proof and links: [Labeled scatterplot], [candidate table or filter screenshot], [walkthrough], [GitHub URL], [live application URL], [NASA dataset URL used by the build].
+Keep SkyOps and Atlas on the Projects index. Lead with the problem and verified features, then show the technology stack, live link, and repository. Pair the SkyOps entry with a guest-console capture. Include an Atlas screenshot when one is available. Explain that Atlas is a screening heuristic and its ranking cannot confirm habitability. Open external web links in a new tab, keep internal navigation in the same tab, and use mailto for email.
 
 ## 10. Components and stack
 
@@ -133,10 +104,10 @@ Both pages use the same reading order. Start with a back link to Projects, H1, s
 | --- | --- |
 | SiteHeader, SiteFooter, SocialLinks | Shared landmarks and navigation |
 | Container, Section, ActionLink, IconLink | Shared grid, spacing and controls |
-| Hero, EnvironmentScene | Semantic text and actions over an independent responsive poster, scrim, focal point and optional motion layer |
-| AboutSection, UniversityAffiliation | Bio, shipwreck and university mark |
-| ProjectList, ProjectPreview | Typed project content and one link per preview |
-| ProjectCaseStudy, ProjectActions, ProjectFigure | Shared case-study layout, verified destinations and captioned media |
+| PageScene, Hero | One persistent decorative background per primary route, with shared navigation and semantic scrolling content |
+| AboutSection, UniversityAffiliation | Bio, education and university mark |
+| ProjectList | Typed project content, optional application figures and verified links on a shared scene |
+| SceneVideo | Optional desktop footage with a static fallback and a pause control |
 | ArchitectureFigure | Project-specific technical diagram with an adjacent text equivalent |
 | AmbientMotion, MotionControls, Reveal | Optional client enhancements with static defaults |
 
@@ -145,9 +116,9 @@ Use the Next.js App Router for three statically rendered content routes, React f
 ## 11. Proposed directory structure
 
 - `DESIGN.md`
-- `src/app/` — shared layout, homepage, global styles and explicit pages under `projects/skyops/` and `projects/atlas/`.
+- `src/app/` — shared layout, global styles, primary pages at /, /about and /projects, plus metadata routes.
 - `src/components/site/` — header, footer, links and layout primitives.
-- `src/components/home/` — hero, About, project previews.
+- `src/components/home/` — lighthouse hero and home introduction.
 - `src/components/projects/` — case-study sections, figures, actions.
 - `src/components/motion/` — optional effects and motion controls.
 - `src/content/` — biography, social destinations and typed project entries.
@@ -155,27 +126,13 @@ Use the Next.js App Router for three statically rendered content routes, React f
 
 ## 12. Motion strategy
 
-Approve a complete static experience first. Keep text visible before any enhancement.
-
-| Effect | Method and limits |
-| --- | --- |
-| Drifting fog and lighting | Programmatic CSS transform/opacity on one or two transparent layers. Use 24–40 second loops and a stationary text scrim. |
-| Lighthouse beam | Programmatic rotation of a soft asset around the lantern. Use an 18–28 second sweep at subdued brightness, clear of the text zone. |
-| Water movement and reflections | Optional generated footage for natural wave and reflection behavior. Preserve the static poster as default. |
-| Film grain and depth | Bake low-opacity grain into still artwork. Use subtle layer separation and optional desktop scroll parallax capped near 12 px. |
-| Social icons and previews | 160 ms color, arrow and media feedback. Limit media scale to about 1.02 and support focus and touch. |
-| Scroll and typography reveals | Motion opacity and travel of up to 12 px over roughly 320 ms for selected lower sections. Keep the hero heading visible immediately. |
-| Route transition | Optional 240 ms incoming fade that preserves native Back, focus and scroll. |
-
-Add a keyboard-accessible pause control for continuous motion and persist the choice across routes. Respect reduced motion by default and suppress autoplay, parallax and smooth scrolling under that preference. Pause ambient effects offscreen and while the tab is hidden.
+Preserve the approved still images. The initial release uses brief CSS entry, hover, and scroll motion under the no-preference motion media query. Content is visible before interaction and remains visible if scroll-driven animation is unsupported. The shared scene accepts optional future video with a still fallback and a pause control. Mobile, reduced-motion, and data-saving visitors keep the still.
 
 ## 13. Environmental imagery and video
 
-Produce one original ocean/lighthouse master with landscape and phone compositions, plus the shipwreck still and aviation and planetary imagery. Record provenance and allowed usage for publishable assets. Export responsive AVIF/WebP stills and verify image quality in dark areas. Keep a stable poster behind every optional effect.
+Use one scenic asset per page. Home uses lighthouse.webp, About uses about-ice.webp, and Projects uses iceberg.webp. Let each image stay behind the reading content as a stationary layer, with focal crops and shading set per route. The layer is transparent to input and hidden from assistive technology. Retain color fallbacks, so a slow image or unsupported positioning leaves the content readable. Treat the UMN mark, social icons and verified application screenshots as functional assets.
 
-A later Higgsfield brief can specify a locked camera at water level, fixed horizon and lantern, restrained fog and wave motion, consistent exposure, no text or cuts, and a seamless 8–12 second loop. Deliver a matching still and muted inline MP4, with WebM if useful. Defer video until after the poster and content render, and use the still when playback fails, screen crops are unsuitable, or connection and motion preferences call for it. Use either baked or programmatic fog and beam in a shot where both would overlap.
-
-Gather real project captures with descriptive captions and legible chart axes. Use a poster for each walkthrough and play it on request. Include captions or a text walkthrough when needed.
+Future motion can move or replace the same scenic layer with a matching clip. Consider restrained desktop parallax only after the static crops are approved. Preserve the same subject, lighting, composition and reading zone across all of a route's content. Reduced-motion mode keeps the still. Avoid loading additional scenic layers or videos during the static phase.
 
 ## 14. Accessibility and performance
 
@@ -190,9 +147,9 @@ Gather real project captures with descriptive captions and legible chart axes. U
 | Phase | Work and acceptance |
 | --- | --- |
 | 1 · Scaffolding and design system | Establish route shells, tokens, type and primitives. Verify shared defaults render. |
-| 2 · Static homepage and About | Compose hero, responsive images, identity and university affiliation. Approve both wide and phone layouts. |
-| 3 · Projects and case studies | Build previews and separate pages. Confirm project claims and use real media where available. |
-| 4 · Navigation and functional interactions | Wire anchors, project links and social actions. Verify keyboard, touch and direct routing. |
+| 2 · Revised static foundation | Build Home, About and Projects with one scene each and shared navigation. Approve wide and phone layouts. |
+| 3 · Project detail and case studies | Complete project media and verified destinations, then build dedicated case studies. Confirm project claims and use real media where available. |
+| 4 · Navigation and functional interactions | Refine navigation and interactive project media. Verify keyboard, touch and direct routing. |
 | 5 · Environmental animation | Add restrained fog and beam. Evaluate optional video, pause behavior and static fallback. |
 | 6 · Interactive motion and transitions | Add reveals and preview interactions. Verify reduced motion and navigation behavior. |
 | 7 · Responsive, accessibility and performance refinement | Check crops, contrast, keyboard and touch targets, and media performance on representative devices. |
@@ -209,14 +166,8 @@ Gather real project captures with descriptive captions and legible chart axes. U
 | SkyOps plans appear as shipped features | Check the public build and architecture before publishing the case study. |
 | Atlas ranking implies confirmed habitability | Explain the screening inputs and limits adjacent to the chart. |
 
-## 17. Missing information and required assets
+## 17. Remaining deployment inputs
 
-- Confirm the public GitHub profile, LinkedIn address and contact email.
-- Confirm GitHub repository and live app URLs for both projects.
-- Approve the proposed subtitle and About copy. Supply any first-person project motivation that should appear.
-- Verify SkyOps features, data sources and deployed architecture. Verify Atlas thresholds, ranking formula, dataset version and deployed UI.
-- Provide portfolio-ready hero, shipwreck, SkyOps and Atlas artwork or approve original production artwork later. Provide the approved university logo or sticker.
-- Provide current screenshots and demos or walkthrough steps. Approve route share imagery before launch. Optional Higgsfield footage can wait for Phase 5.
-
-Development begins after approval of this design.
-
+- Set PORTFOLIO_SITE_URL after selecting the production origin.
+- An Atlas application screenshot is optional. Add it to the typed project media when available.
+- Optional Higgsfield video can be added later without replacing or restructuring the initial scene.

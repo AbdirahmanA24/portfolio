@@ -15,6 +15,15 @@
 - Verify personal details, project features, accomplishments, and external links before publishing them. Use clearly marked editorial placeholders for missing information and render only verified links.
 - Preserve responsive layouts, keyboard access, visible focus, contrast, reduced-motion support, static fallbacks, and the performance targets in DESIGN.md.
 
+## Git workflow
+
+- Inspect git status before beginning work and preserve unrelated changes.
+- Run relevant lint, type-checking, and production build checks after each phase. Resolve blocking errors before committing.
+- Stage all relevant implementation files and create a descriptive commit after successfully completing each phase.
+- Keep secrets, installed dependencies, build artifacts, and unrelated changes out of commits.
+- Leave pushing to GitHub to the user.
+- Report the commit hash, commit message, verification results, and working tree status.
+
 ## Phase handoff
 
 - Run relevant lint, type-checking, and production build checks after implementation. Report any check that could not run and why.

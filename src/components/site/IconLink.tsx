@@ -7,8 +7,10 @@ interface IconLinkProps {
 }
 
 export function IconLink({ href, label, children }: IconLinkProps) {
+  const external = /^https?:\/\//i.test(href);
   return (
-    <a className="icon-link" href={href} aria-label={label}>
+    <a className="icon-link" href={href} aria-label={external ? `${label} (new tab)` : label}
+      target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined}>
       <span aria-hidden="true">{children}</span>
     </a>
   );

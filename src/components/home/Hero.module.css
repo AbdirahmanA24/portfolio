@@ -1,0 +1,17 @@
+.hero {
+  display: grid;
+  flex: 1;
+  align-content: end;
+  min-height: calc(100svh - 4rem);
+  padding-block: var(--space-8) var(--space-5);
+}
+
+.name {
+  max-inline-size: 6.25em;
+  overflow-wrap: anywhere;
+  text-shadow: 0 2px 12px #080f1559;
+}
+
+@media (min-width: 48rem) {
+  .hero { padding-block-end: clamp(3rem, 9svh, 7rem); }
+}

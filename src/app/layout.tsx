@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/site/SiteFooter";
-import { SiteHeader } from "@/components/site/SiteHeader";
 import { site } from "@/content/site";
 import "./globals.css";
 
@@ -17,8 +16,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <a className="skip-link action-link action-link--primary fixed top-3 left-3 z-10" href="#main-content">
           Skip to content
         </a>
-        <SiteHeader />
-        <main id="main-content" tabIndex={-1} className="flex-1">{children}</main>
+        {children}
         <SiteFooter />
       </body>
     </html>
