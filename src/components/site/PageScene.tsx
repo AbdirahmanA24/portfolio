@@ -15,7 +15,6 @@ export function PageScene({ route, children }: { route: PrimaryRoute; children: 
       <div className={styles.backdrop} style={{ "--scene-focal": scene.focalPoint } as CSSProperties} aria-hidden="true">
         <Image src={scene.image} alt="" fill sizes="100vw" unoptimized={route === "/about"} preload className={styles.image} />
         {scene.video && <SceneVideo src={scene.video} focalPoint={scene.focalPoint} />}
-        {route === "/" && <div className={styles.fog} />}
       </div>
       <div className={styles.foreground}>
         <SiteHeader current={route} />

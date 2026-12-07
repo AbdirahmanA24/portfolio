@@ -40,50 +40,6 @@
 .home .backdrop::after { background: #080f153d; }
 .projects .backdrop::after { background: #080f1547; }
 
-.fog { display: none; }
-
-@media (prefers-reduced-motion: no-preference) {
-  .fog {
-    position: absolute;
-    inset: 0;
-    display: block;
-    overflow: hidden;
-  }
-
-  .fog::before,
-  .fog::after {
-    position: absolute;
-    inline-size: min(105%, 84rem);
-    block-size: 32%;
-    background: center / 100% 100% no-repeat;
-    content: "";
-    animation: fogDrift linear infinite;
-  }
-
-  .fog::before {
-    inset: 22% auto auto 8%;
-    background-image: url("/media/home-fog-high.webp");
-    --fog-density: 0.22;
-    animation-duration: 97s;
-    animation-delay: -29s;
-  }
-
-  .fog::after {
-    inset: 38% auto auto -4%;
-    background-image: url("/media/home-fog-low.webp");
-    --fog-density: 0.15;
-    animation-duration: 131s;
-    animation-delay: -84s;
-  }
-}
-
-@keyframes fogDrift {
-  0%   { transform: translate3d(-18%, 1%, 0); opacity: 0; }
-  23%  { opacity: var(--fog-density); }
-  52%  { opacity: calc(var(--fog-density) * 0.58); }
-  75%  { opacity: var(--fog-density); }
-  100% { transform: translate3d(18%, -2%, 0); opacity: 0; }
-}
 
 .about {
   background: #020608;
